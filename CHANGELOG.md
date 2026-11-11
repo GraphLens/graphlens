@@ -5,13 +5,31 @@ All notable changes to the **GraphLens™** extension will be documented in this
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [0.4.2] - 2026-11-11
+
+### Core & Stability
+-   Increased maximum entity reference resolution attempts from 20 to 50, enhancing initial exploration reliability during cold TypeScript Language Server start
+
+### Relations & Entity Insights
+-   Refined and optimized related entity groups for improved semantic clarity for the entities:
+    -   Directives: added `Exported from` and elevated `Host directives` above connection groups
+    -   Pipes: added `Exported from` group
+
+### UI/UX Improvements
+-   Added cursor pass-through for seasonal SVG overlays (spiderwebs and spiders) to prevent interfering with graph node interactions
+
+### Documentation
+-   Updated section [2.1. How It Works](https://github.com/GraphLens/graphlens#21-how-it-works) in `README.md`: refined project key features, clarified zero-configuration and core capabilities
+-   Refined header badges for improved clarity and readability of project status, release timeline and metrics
+
+
 ## [0.4.1] - 2026-10-30
 
 ### Stability improvements and Halloween atmosphere 🎃🍬
 
 ### Features
 -   Added settings to control visibility, alignment, and priority for the GraphLens status bar item
--   Implemented and improved a state-full tracking system for project-level notifications, such as missing entry points or configurations, that persists across single-project refreshes, but resets upon full workspace re-exploration
+-   Implemented and improved a stateful tracking system for project-level notifications, such as missing entry points or configurations, that persists across single-project refreshes, but resets upon full workspace re-exploration
 -   Introduced opt-in seasonal decorations in the GraphView panel, featuring corner spiderweb overlays, pumpkins on root graph nodes, and thematic loader animations, accessible via the `halloweenAtmosphere` setting and GraphView's General info
 
 ### Performance & Stability

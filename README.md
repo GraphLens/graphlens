@@ -3,18 +3,15 @@
     <img src="./assets/logo.png" alt="logo" width="150" />
     <h1>GraphLens</h1>
     <p align="center">
-        <a href="https://marketplace.visualstudio.com/items?itemName=GraphLens.graphlens&ssr=false#overview" title="Version"><img src="https://img.shields.io/badge/Version-0.4.1-blue.svg" alt="Version" /></a>
-        <a href="https://github.com/GraphLens/graphlens" title="Status"><img src="https://img.shields.io/badge/Status-Public%20Beta-orange.svg" alt="status" /></a>
-        <a href="https://github.com/GraphLens/graphlens/blob/main/LICENSE.txt" title="GraphLens End-User License Agreement (EULA)"><img src="https://img.shields.io/badge/License-Proprietary-blueviolet.svg" alt="license" /></a>
-        <a href="https://github.com/GraphLens/graphlens/blob/main/LICENSE.txt" title="Commercial Use"><img src="https://img.shields.io/badge/Commercial_Use-Free-success.svg" alt="Commercial Use" /></a>
+        <a href="https://marketplace.visualstudio.com/items?itemName=GraphLens.graphlens&ssr=false#overview" title="Version"><img src="https://img.shields.io/badge/Version-0.4.2-blue.svg" alt="Version" /></a>
+        <a href="https://github.com/GraphLens/graphlens/blob/main/LICENSE.txt" title="GraphLens End-User License Agreement (EULA)"><img src="https://img.shields.io/badge/License-Free_EULA-success.svg" alt="license" /></a>
         <a href="https://open-vsx.org/extension/GraphLens/graphlens" title="Verification on Open VSX Registry"><img src="https://img.shields.io/badge/Open%20VSX-Verified-8a35da?logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjMiIHZpZXdCb3g9IjAgMCAyMCAyMyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTAgMC41TDAgNC41TDAuNTU1NTU2IDEwLjVDMS4xMzA2MSAxNi4wNSA0LjI2NjY3IDIxLjI0IDEwIDIyLjVDMTUuNzMzMyAyMS4yNCAxOC44NjM5IDE2LjA1IDE5LjQ0NDQgMTAuNUwyMCA0LjVMMTAgMC41Wk04LjE4MTU5IDE2LjA0NTRMMy43ODk0NCAxMS45NDUzTDUuMzM3NjggMTAuNUw4LjE4MTU5IDEzLjE0NDZMMTUuNDE3NyA2LjM4OTYxTDE2Ljk2NTkgNy44NDUxNkw4LjE4MTU5IDE2LjA0NTRaIiBmaWxsPSJ3aGl0ZSIgLz4gPC9zdmc+Cg==" alt="Verification on Open VSX Registry" /></a>
         <a href="https://vt-scan.graphlens.dev" title="VirusTotal Scan Report"><img src="https://img.shields.io/badge/VirusTotal-%E2%9C%93%200%2F65%20Clean-2962FF?logo=virustotal&color=2962FF" alt="VirusTotal Scan Report" /></a>
         <br>
         <img src="https://img.shields.io/endpoint?url=https://graphlens-total-downloads-script.vercel.app/api/stats&color=blue&label=Total%20downloads&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTUiIGhlaWdodD0iMTMiIHZpZXdCb3g9IjAgMCAxNSAxMyIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTAuNSA0QzguMDE1IDQgNiA2LjAxNSA2IDguNUM2IDEwLjk4NSA4LjAxNSAxMyAxMC41IDEzQzEyLjk4NSAxMyAxNSAxMC45ODUgMTUgOC41QzE1IDYuMDE1IDEyLjk4NSA0IDEwLjUgNFpNMTIuODU0IDguODU0TDEwLjg1NCAxMC44NTRDMTAuODA2IDEwLjkwMiAxMC43NTEgMTAuOTM4IDEwLjY5MiAxMC45NjNDMTAuNjM0IDEwLjk4NyAxMC41NyAxMSAxMC41MDQgMTEuMDAxSDEwLjQ5OEMxMC40MzEgMTEuMDAxIDEwLjM2OCAxMC45ODcgMTAuMzEgMTAuOTYzQzEwLjI1MiAxMC45MzkgMTAuMTk3IDEwLjkwMyAxMC4xNSAxMC44NTdMMTAuMTQ3IDEwLjg1NEw4LjE0NyA4Ljg1NEM3Ljk1MiA4LjY1OSA3Ljk1MiA4LjM0MiA4LjE0NyA4LjE0N0M4LjM0MiA3Ljk1MiA4LjY1OSA3Ljk1MiA4Ljg1NCA4LjE0N0wxMCA5LjI5NFY2LjAwMUMxMCA1LjcyNSAxMC4yMjQgNS41MDEgMTAuNSA1LjUwMUMxMC43NzYgNS41MDEgMTEgNS43MjUgMTEgNi4wMDFWOS4yOTRMMTIuMTQ2IDguMTQ3QzEyLjM0MSA3Ljk1MiAxMi42NTggNy45NTIgMTIuODUzIDguMTQ3QzEzLjA0OCA4LjM0MiAxMy4wNDggOC42NTkgMTIuODUzIDguODU0SDEyLjg1NFpNMy4xNjA2MyA4LjVINVYxMEgzLjI1QzEuNDU1IDEwIDAgOC41NDUgMCA2Ljc1QzAgNS4wMjkgMS4zMzggMy42MiAzLjAzIDMuNTA3QzMuMjczIDEuNTMgNC45NTggMCA3IDBDOC44NjIgMCAxMC40MTEgMS4yNzggMTAuODU3IDNMOS4yNTYzMiAzLjE3NTUzQzguOTMzNjcgMi4zMDgyMiA4LjMwMyAxLjU3OTA3IDcgMS41NzkwN0M1LjI4OTQ2IDEuNjk0MjUgNC44ODYzMyAyLjI3MDE2IDQuNDk0MjUgNC4xMDI1MkM0LjQ5NDI1IDQuMzc4NTIgNC4wMTg2IDQuODc1MjQgMy43NDI2IDQuODc1MjRMMy4wNjczNyA0Ljk1MTI0QzIuMTIzMiA1LjA3Nzc3IDEuNDA4NTcgNS42NjQ0OSAxLjQ0ODU3IDYuNzVDMS40ODc0MSA3LjgwMzk1IDIuMjc3MzkgOC40MTgzOCAzLjE2MDYzIDguNVoiIGZpbGw9IndoaXRlIiAvPjwvc3ZnPgo=" alt="Total Downloads" />
-        <a href="https://github.com/GraphLens/graphlens" title="GitHub stars"><img src="https://img.shields.io/github/stars/GraphLens/graphlens?style=flat&logo=github&color=gold" alt="GitHub stars" /></a>
-        <a href="https://github.com/GraphLens/graphlens/commits/main" title="GitHub latest update"><img src="https://img.shields.io/github/last-commit/GraphLens/graphlens?style=flat&color=blueviolet&logo=github&cacheSeconds=7200" alt="GitHub last commit" /></a>
-        <a href="https://github.com/GraphLens/graphlens/issues" title="GitHub open Issues"><img src="https://img.shields.io/github/issues/GraphLens/graphlens?style=flat&color=blueviolet&logo=github&cacheSeconds=7200" alt="GitHub issues" /></a>
-        <a href="https://github.com/orgs/GraphLens/discussions" title="GitHub Discussions"><img src="https://img.shields.io/github/discussions/GraphLens/graphlens?style=flat&logo=github&color=blueviolet&cacheSeconds=7200" alt="GitHub Discussions" /></a>
+        <a href="https://github.com/GraphLens/graphlens" title="GitHub stars"><img src="https://img.shields.io/github/stars/GraphLens/graphlens?style=flat&logo=github&label=Stars&color=gold" alt="GitHub stars" /></a>
+        <a href="https://github.com/GraphLens/graphlens/releases" title="GitHub latest release"><img src="https://img.shields.io/github/release-date/GraphLens/graphlens?style=flat&logo=github&label=Release%20date&color=blueviolet&cacheSeconds=7200" alt="GitHub latest release" /></a>
+        <a href="https://github.com/GraphLens/graphlens/issues" title="GitHub open Issues"><img src="https://img.shields.io/github/issues/GraphLens/graphlens?style=flat&logo=github&label=Issues&color=blueviolet&cacheSeconds=7200" alt="GitHub issues" /></a>
     </p>
     <h3>Interactive architecture visualizer for Angular projects</h3>
     <p>Transforms code entropy into structured, navigable graphs</p>
@@ -31,7 +28,7 @@
 
 ### 📢 Updates
 
-> **Release 0.4.1:** Stability and UX upgrades, state-full notifications, customizable Status Bar settings, and the seasonal Halloween Atmosphere! Explore the details on the [Release page](https://github.com/GraphLens/graphlens/releases/tag/v0.4.1).
+> **Releases 0.4.1–0.4.2:** Stability and UX upgrades, stateful notifications, customizable Status Bar settings, and the seasonal Halloween Atmosphere! Explore the details on the [Releases page](https://github.com/GraphLens/graphlens/releases).
 
 > **Foundation & Identity:** Meet our new brand style and explore the principal concepts driving GraphLens – from software entropy to code liquidity – in the [Core Philosophy](#7-core-philosophy-).
 
@@ -82,7 +79,7 @@ GraphLens activates automatically when an `angular.json` configuration file is d
 
 The extension scans your VS Code workspace and explores Angular projects and _program entities_<sup>1</sup>: Modules, Routes, Components, Directives, and Pipes (metadata & list support). It analyzes Angular metadata properties (imports, declarations, exports, etc.) to resolve relationships between program entities. Based on collected data, it builds interactive directed graphs for three _abstraction levels_<sup>2</sup> of architecture: Module Hierarchy, Navigation Map, and Component Tree.
 
-GraphLens weighs just **~0.5 MB**, requires **zero configuration** and is ready out of the box immediately after installation. The analysis is performed **locally** and completes **in seconds to a few minutes**. All processing is performed without AI models – your project data never leaves your machine. The analysis results are **deterministic, reproducible and consistent** given the same input. Under identical conditions, you will always get an accurate "snapshot" of your project's reality.
+GraphLens weighs just ~1.3 MB, requires **zero configuration** and is ready out of the box immediately after installation. The analysis is performed **locally** and completes **in seconds to a few minutes**. All processing is performed without AI models – your project data never leaves your machine. The analysis results are **deterministic, reproducible and consistent** given the same input. Under identical conditions, you will always get an accurate architectural snapshot of your project's reality.
 
 #### Quick demonstration
 
@@ -251,11 +248,11 @@ This extension is licensed under the **GraphLens End-User License Agreement (EUL
 -   **You are free to:** Use for personal, educational, and commercial projects free of charge. You own the generated graphs, lists, tree views, and visualizations.
 -   **You may not:** Decompile, reverse engineer, extract internal data, modify, resell, or create derivative works based on this software.
 
-See the full [License agreement](./LICENSE.txt) file for details.
+See the full [License Agreement](./LICENSE.txt) file for details.
 
 The example code located in the `demo` directory is provided under the [MIT License](./demo/LICENSE-MIT.txt).
 
-Third-party graphical assets are credited under their respective licenses in [THIRD_PARTY_NOTICES.txt](https://github.com/GraphLens/graphlens/blob/main/THIRD_PARTY_NOTICES.txt).
+Third-party graphical assets are credited under their respective licenses in [Third-Party Notices](https://github.com/GraphLens/graphlens/blob/main/THIRD_PARTY_NOTICES.txt).
 
 ---
 
