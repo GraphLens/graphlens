@@ -5,6 +5,45 @@ All notable changes to the **GraphLens™** extension will be documented in this
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [0.4.3] - 2026-12-22
+
+### Multi-route & router-outlet support, Command Palette enhancements, and Winter Holiday Atmosphere 🎄❄️✨
+
+### Features
+
+#### Routing & Model
+-   Added support for multiple routes for lazy-loaded modules and routed components
+-   Introduced the `RouterOutlet` entity type with basic component association
+-   Added support for multiple `router-outlet` instances across routing and routed entities
+
+#### Command Palette & Relations List
+-   Added a top `Source files` group for the current entity in the Relations list, with optional line numbers when multiple entities share a file
+-   Added `router-outlet` entries for routes, components, and additional named outlets for modules, with direct navigation to their HTML templates
+-   Added a `Show on Graph` action button to the Relations list header for the current entity
+-   Added `Alt + RightArrow` shortcut support for drill-down commands (`Find Entity` and `Explore Relations`) in the Command Palette
+-   Refined the contents and ordering of related entity groups
+
+#### Winter Holiday Atmosphere
+-   Introduced the Winter Holiday Atmosphere in GraphView, featuring garlands, an optional Snow toggle with `prefers-reduced-motion` accessibility support, festive loader decorations, and Santa hats on root nodes
+-   Replaced the temporary Halloween setting with a permanent `graphlens.holidayAtmosphere` setting to control the seasonal decoration toggle in GraphView during holiday periods
+
+### Core & Stability
+-   Implemented outdated-format detection and notifications across Structure Tree, Command Palette lists, and GraphView, offering one-click workspace re-exploration and reopening of GraphView if needed
+-   Increased maximum entity reference resolution attempts from 50 to 100 to further improve initial exploration reliability
+-   Implemented deferred command dispatching during GraphView initialization, eliminating lag and dropped node-focus commands when invoked from the editor while GraphView is closed
+
+### Improvements & Fixes
+-   Refined tooltip movement animations in GraphView for faster, smoother transitions without spring bounce
+-   Hid project refresh and workspace restart actions in the Structure Tree while an exploration is actively running
+-   Fixed lazy-loading flag detection for routes loading payloads via default exports
+-   Fixed route file path visibility toggling in the Relations list
+-   Fixed and improved handling of `AppConfig` and the virtual `root` route entity in the Relations list
+
+### Documentation
+-   Added a new entry (#5) to section [6. FAQ](https://github.com/GraphLens/graphlens#6-faq) in `README.md`, explaining definition and reference lookup exceptions during initial full exploration and how to resolve them
+-   Centered the final tagline in `README.md`
+
+
 ## [0.4.2] - 2026-11-11
 
 ### Core & Stability

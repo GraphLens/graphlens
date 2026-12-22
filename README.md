@@ -3,7 +3,7 @@
     <img src="./assets/logo.png" alt="logo" width="150" />
     <h1>GraphLens</h1>
     <p align="center">
-        <a href="https://marketplace.visualstudio.com/items?itemName=GraphLens.graphlens&ssr=false#overview" title="Version"><img src="https://img.shields.io/badge/Version-0.4.2-blue.svg" alt="Version" /></a>
+        <a href="https://marketplace.visualstudio.com/items?itemName=GraphLens.graphlens&ssr=false#overview" title="Version"><img src="https://img.shields.io/badge/Version-0.4.3-blue.svg" alt="Version" /></a>
         <a href="https://github.com/GraphLens/graphlens/blob/main/LICENSE.txt" title="GraphLens End-User License Agreement (EULA)"><img src="https://img.shields.io/badge/License-Free_EULA-success.svg" alt="license" /></a>
         <a href="https://open-vsx.org/extension/GraphLens/graphlens" title="Verification on Open VSX Registry"><img src="https://img.shields.io/badge/Open%20VSX-Verified-8a35da?logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjMiIHZpZXdCb3g9IjAgMCAyMCAyMyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTAgMC41TDAgNC41TDAuNTU1NTU2IDEwLjVDMS4xMzA2MSAxNi4wNSA0LjI2NjY3IDIxLjI0IDEwIDIyLjVDMTUuNzMzMyAyMS4yNCAxOC44NjM5IDE2LjA1IDE5LjQ0NDQgMTAuNUwyMCA0LjVMMTAgMC41Wk04LjE4MTU5IDE2LjA0NTRMMy43ODk0NCAxMS45NDUzTDUuMzM3NjggMTAuNUw4LjE4MTU5IDEzLjE0NDZMMTUuNDE3NyA2LjM4OTYxTDE2Ljk2NTkgNy44NDUxNkw4LjE4MTU5IDE2LjA0NTRaIiBmaWxsPSJ3aGl0ZSIgLz4gPC9zdmc+Cg==" alt="Verification on Open VSX Registry" /></a>
         <a href="https://vt-scan.graphlens.dev" title="VirusTotal Scan Report"><img src="https://img.shields.io/badge/VirusTotal-%E2%9C%93%200%2F65%20Clean-2962FF?logo=virustotal&color=2962FF" alt="VirusTotal Scan Report" /></a>
@@ -28,7 +28,7 @@
 
 ### 📢 Updates
 
-> **Releases 0.4.1–0.4.2:** Stability and UX upgrades, stateful notifications, customizable Status Bar settings, and the seasonal Halloween Atmosphere! Explore the details on the [Releases page](https://github.com/GraphLens/graphlens/releases).
+> **Release 0.4.3:** Multiple routes and router outlets support, Command Palette entity list enhancements, and the seasonal Winter Holiday Atmosphere! Explore the details on the [Releases page](https://github.com/GraphLens/graphlens/releases).
 
 > **Foundation & Identity:** Meet our new brand style and explore the principal concepts driving GraphLens – from software entropy to code liquidity – in the [Core Philosophy](#7-core-philosophy-).
 
@@ -213,6 +213,18 @@ A detailed development roadmap for this year is available here – [Roadmap 2026
     </p>
 </details>
 
+<details>
+    <summary><strong>Why do "Missing definition: Definition..." or "Incomplete reference list: References resolution cancelled due to exceeding maximum lookup depth" errors occur?</strong></summary>
+    <p>
+        These errors occur when resolving an entity's definition or references via <code>Go to Definition</code> or <code>Find All References</code> exceeds the maximum number of recursive lookup attempts. Although GraphLens increased this limit to 100 attempts in v0.4.3, these errors may still occur due to (1) a cold TypeScript Language Server, (2) missing project dependencies, or (3) <code>tsconfig</code> configuration issues that prevent the editor from resolving definitions or references.
+    </p>
+    <ul>
+        <li><strong>Cold TypeScript Language Server:</strong> Restart exploration, or manually invoke the corresponding command from the context menu on the entity identifier reported in the GraphLens error message until it returns valid results, then restart exploration.</li>
+        <li><strong>Missing dependencies:</strong> Install all workspace project dependencies and run exploration again.</li>
+        <li><strong><code>tsconfig</code> configuration issues:</strong> Resolve the underlying <code>tsconfig</code> errors reported by the TypeScript Language Server so the editor can locate definitions and references, then run exploration again.</li>
+    </ul>
+</details>
+
 
 ## 7. Core Philosophy 🌀
 
@@ -252,8 +264,6 @@ See the full [License Agreement](./LICENSE.txt) file for details.
 
 The example code located in the `demo` directory is provided under the [MIT License](./demo/LICENSE-MIT.txt).
 
-Third-party graphical assets are credited under their respective licenses in [Third-Party Notices](https://github.com/GraphLens/graphlens/blob/main/THIRD_PARTY_NOTICES.txt).
-
 ---
 
 
@@ -264,4 +274,4 @@ Third-party graphical assets are credited under their respective licenses in [Th
 
 ---
 
-**Created with respect for human ingenuity ✨🚀**
+<p align="center"><strong>Created with respect for human ingenuity ✨🚀**</strong></p>
