@@ -47,7 +47,7 @@
 - [6. FAQ](#6-faq)
 - [7. Core Philosophy](#7-core-philosophy-)
 - [8. Feedback & Contribution](#8-feedback--contribution)
-- [9. License](#9-license)
+- [9. License & Security](#9-license--security)
 
 
 ## 1. Definition & Purpose
@@ -251,18 +251,20 @@ This is a public repository created for feedback:
 If you find GraphLens useful, please consider [leaving a review on the Marketplace](https://marketplace.visualstudio.com/items?itemName=graphlens.graphlens&ssr=false#review-details). It helps immensely!
 
 
-## 9. License
+## 9. License & Security
 
-**GraphLens™** is proprietary software. Copyright © 2025–2026 Synergy Spectrum Labs LLC. All Rights Reserved.
+**GraphLens™** is proprietary software. Copyright © 2025–2026 xxx. All Rights Reserved.
 
 This extension is licensed under the **GraphLens End-User License Agreement (EULA)**
 
 -   **You are free to:** Use for personal, educational, and commercial projects free of charge. You own the generated graphs, lists, tree views, and visualizations.
 -   **You may not:** Decompile, reverse engineer, extract internal data, modify, resell, or create derivative works based on this software.
 
-See the full [License Agreement](./LICENSE.txt) file for details.
+See the [License Agreement](./LICENSE.txt) for full terms.
 
 The example code located in the `demo` directory is provided under the [MIT License](./demo/LICENSE-MIT.txt).
+
+For security and privacy details, official distribution channels, and vulnerability reporting, see the [Security Policy](./SECURITY.md).
 
 ---
 
